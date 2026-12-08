@@ -10,10 +10,10 @@
       "resolved": "ghcr.io/devcontainers-extra/features/tmux-apt-get@sha256:7d15e519840976e86642bba9180e11cba88dd07a00209c7f589d6112d9876c89",
       "integrity": "sha256:7d15e519840976e86642bba9180e11cba88dd07a00209c7f589d6112d9876c89"
     },
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {
-      "version": "2.17.0",
-      "resolved": "ghcr.io/devcontainers/features/docker-in-docker@sha256:25b9f05705ffba7dbe503230ac76081419306f8c8bc88e0ce78c4ecd99a0c78c",
-      "integrity": "sha256:25b9f05705ffba7dbe503230ac76081419306f8c8bc88e0ce78c4ecd99a0c78c"
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {
+      "version": "4.1.4",
+      "resolved": "ghcr.io/devcontainers/features/docker-in-docker@sha256:c3202a8024b7ccf5248b65c5574b5217149c77a1bec458e463ddb832a55362eb",
+      "integrity": "sha256:c3202a8024b7ccf5248b65c5574b5217149c77a1bec458e463ddb832a55362eb"
     },
     "ghcr.io/va-h/devcontainers-features/uv:1": {
       "version": "1.1.4",
